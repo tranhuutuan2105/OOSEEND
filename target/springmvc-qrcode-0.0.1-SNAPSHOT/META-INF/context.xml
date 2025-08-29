@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Context path="/springmvc-qrcode" antiResourceLocking="true" reloadable="false">
+    <!-- Disable auto reload to prevent memory leaks -->
+    <WatchedResource>WEB-INF/web.xml</WatchedResource>
+
+    <WatchedResource>${catalina.base}/conf/web.xml</WatchedResource>
+    
+    <!-- Configure session timeout -->
+    <Manager pathname="" />
+    
+    <!-- Disable JSP reloading -->
+    <JarScanner scanClassPath="false" />
+</Context> 
